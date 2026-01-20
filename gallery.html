@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .gallery-container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+        .gallery-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            color: #333;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+        .gallery-item {
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            background: #fff;
+            transition: box-shadow 0.3s;
+        }
+        .gallery-item:hover {
+            box-shadow: 0 6px 24px rgba(0,0,0,0.18);
+        }
+        .gallery-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: transform 0.4s, filter 0.4s;
+        }
+        .gallery-item:hover .gallery-img {
+            transform: scale(1.08);
+            filter: brightness(1.1) contrast(1.1);
+            border: 3px solid #0078d7;
+        }
+    </style>
+</head>
+<body>
+    <div class="gallery-container">
+        <h1 class="gallery-title">My Gallery</h1>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="bat.jpg" alt="Gallery Image 1" class="gallery-img">
+            </div>
+            <div class="gallery-item">
+                <img src="white.png" alt="Gallery Image 2" class="gallery-img">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Gallery Image 3" class="gallery-img">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Gallery Image 4" class="gallery-img">
+            </div>
+        </div>
+    </div>
+</body>
+</html>

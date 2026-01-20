@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Pricelist</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 400px;
+        }
+
+        th,
+        td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+
+        input[type="number"] {
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .total {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h3>Pricelist Total</h3>
+
+    <table>
+        <tr>
+            <th>No.</th>
+            <th>Item</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Milk</td>
+            <td><input type="number" oninput="calculateTotal()" class="price"></td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Bread</td>
+            <td><input type="number" oninput="calculateTotal()" class="price"></td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Noodles</td>
+            <td><input type="number" oninput="calculateTotal()" class="price"></td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Cheese</td>
+            <td><input type="number" oninput="calculateTotal()" class="price"></td>
+        </tr>
+        <tr class="total">
+            <td colspan="2">Total Price</td>
+            <td><input type="number" id="total" readonly></td>
+        </tr>
+    </table>
+
+    <script>
+        function calculateTotal() {
+            let total = 0;
+            let prices = document.getElementsByClassName("price");
+
+            for (let i = 0; i < prices.length; i++) {
+                total += prices[i].valueAsNumber || 0;
+            }
+
+            document.getElementById("total").value = total;
+        }
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Web Page</title>
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: green;
+            color: white;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1em;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        nav li a {
+            color: white;
+            text-decoration: none;
+            padding: 0 15px;
+        }
+
+        .container {
+            display: flex;
+            width: 90%;
+            margin: 20px auto;
+            gap: 20px;
+        }
+
+        .sidebar {
+            height: 400px;
+            background-color: rgb(105, 105, 2);
+            width: 200px;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+            border-right: 2px solid #ccc;
+            margin-right: 20px;
+        }
+
+        main {
+            flex-grow: 1;
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        /* Mobile responsiveness */
+        @media (max-width: 600px) {
+            header {
+                padding: 0.5em;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            nav li a {
+                display: block;
+                padding: 10px 12px;
+            }
+
+            .container {
+                flex-direction: column;
+                width: 100%;
+                margin: 10px auto;
+                gap: 12px;
+            }
+
+            .sidebar {
+                width: 100%;
+                height: auto;
+                margin-right: 0;
+                border-right: none;
+                border-bottom: 2px solid #ccc;
+            }
+
+            main {
+                padding: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#">Dashboard</a></li>
+                <li><a href="#">Financials</a></li>
+                <li><a href="#">Academics</a></li>
+                <li><a href="#">Resources</a></li>
+                <li><a href="#">Notice Board</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        <aside class="sidebar">
+            <h2>Welcome to Dedan Kimathi University of Technology</h2>
+        </aside>
+        <main>
+            <h1><b>OUR SCHOOL</b></h1>
+            <p>Our school has two departments namely; Computer Science and Information Technology.</p>
+            <hr>
+            <h1><b>OUR STUDENTS</b></h1>
+            <p>Our school is able to attract the best stuents due to its programs' competitiveness in the industry.</p>
+        </main>
+    </div>
+</body>
+
+</html>

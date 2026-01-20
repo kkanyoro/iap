@@ -1,0 +1,245 @@
+/* Portfolio Basic Styling with Dark Mode Support */
+
+/* CSS Custom Properties for Light and Dark Mode */
+:root {
+    /* Light mode colors */
+    --bg-primary: #f4f4f4;
+    --bg-secondary: #ffffff;
+    --bg-tertiary: #ecf0f1;
+    --text-primary: #333333;
+    --text-secondary: #2c3e50;
+    --accent-primary: #3498db;
+    --accent-secondary: #2980b9;
+    --header-bg: #2c3e50;
+    --footer-bg: #34495e;
+    --shadow: rgba(0,0,0,0.1);
+    --border-accent: #3498db;
+}
+
+/* Dark mode colors */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-primary: #1a1a1a;
+        --bg-secondary: #2d2d2d;
+        --bg-tertiary: #3a3a3a;
+        --text-primary: #e0e0e0;
+        --text-secondary: #ffffff;
+        --accent-primary: #5dade2;
+        --accent-secondary: #85c1e9;
+        --header-bg: #1c1c1c;
+        --footer-bg: #1c1c1c;
+        --shadow: rgba(255,255,255,0.1);
+        --border-accent: #5dade2;
+    }
+}
+
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: var(--text-primary);
+    background-color: var(--bg-primary);
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header styles */
+header {
+    background-color: var(--header-bg);
+    color: var(--text-secondary);
+    text-align: center;
+    padding: 1rem 0;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+}
+
+header h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+}
+
+/* Navigation styles */
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+}
+
+.main-nav li {
+    margin: 0;
+}
+
+.main-nav a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    border: 2px solid transparent;
+}
+
+/* Main content */
+main {
+    background-color: var(--bg-secondary);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px var(--shadow);
+}
+
+/* Section styles */
+.section {
+    margin-bottom: 2rem;
+    padding: 1rem 0;
+}
+
+h2 {
+    color: var(--text-secondary);
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    border-left: 4px solid var(--border-accent);
+    padding-left: 1rem;
+}
+
+/* Paragraph styles */
+p {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    text-align: justify;
+    color: var(--text-primary);
+}
+
+/* List styles */
+ul {
+    margin-left: 2rem;
+    margin-bottom: 1rem;
+}
+
+li {
+    margin-bottom: 0.8rem;
+    font-size: 1.05rem;
+    color: var(--text-primary);
+}
+
+/* Project article styles */
+article {
+    background-color: var(--bg-tertiary);
+    padding: 1rem;
+    border-radius: 5px;
+    margin: 0.5rem 0;
+}
+
+article strong {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+}
+
+/* Link styles */
+a {
+    color: var(--accent-primary);
+    text-decoration: none;
+}
+
+/* Address styles */
+address {
+    font-style: normal;
+}
+
+address p {
+    margin-bottom: 0.5rem;
+    color: var(--text-primary);
+}
+
+/* HR styles */
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, var(--accent-primary), var(--accent-secondary));
+    margin: 2rem 0;
+    border-radius: 2px;
+}
+
+/* Footer styles */
+footer {
+    background-color: var(--footer-bg);
+    color: var(--text-secondary);
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+    border-radius: 8px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    .main-nav ul {
+        gap: 1rem;
+    }
+    
+    .main-nav a {
+        font-size: 1rem;
+        padding: 0.4rem 0.8rem;
+    }
+    
+    main {
+        padding: 1rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    ul {
+        margin-left: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.8rem;
+        letter-spacing: 1px;
+    }
+    
+    .main-nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .main-nav a {
+        font-size: 0.9rem;
+        padding: 0.3rem 0.6rem;
+    }
+    
+    h2 {
+        font-size: 1.3rem;
+    }
+    
+    p, li {
+        font-size: 1rem;
+    }
+}
